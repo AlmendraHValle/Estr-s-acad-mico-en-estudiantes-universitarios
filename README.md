@@ -1,2 +1,2 @@
-# Estr-s-acad-mico-en-estudiantes-universitarios
+# Estre-s-acad-mico-en-estudiantes-universitarios
 Investigacion-Estres-Academico 
